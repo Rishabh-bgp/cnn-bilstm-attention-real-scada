@@ -14,6 +14,8 @@ R. Aryan and T. Hiwarkar, "Hybrid deep learning models with attention mechanisms
 
 **CNN–BiLSTM–Attention (turbine SCADA)** is the reference implementation of my paper on CNN–BiLSTM–Attention wind speed forecasting on wind turbine SCADA data. The paper proposes applying the **CNN–BiLSTM–Attention** hybrid to **real SCADA data** from an Indian onshore wind turbine (52,592 ten-minute records from 2018, resampled to 8,760 hours). This repository runs on synthetic data because the real data is confidential. It compares the hybrid with ARIMA, SVR, XGBoost, Random Forest and LSTM for next-hour wind speed, and adds seasonal decomposition, residual diagnostics, Diebold–Mariano tests and wind-regime stratified errors.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 - A **SCADA CSV loader**: 10-minute records are mean-aggregated to hourly (52,592 -> 8,760 in the paper), gaps (~0.2 %) linearly interpolated, chronological 80/20 split (7,008 / 1,752).
